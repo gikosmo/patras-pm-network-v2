@@ -26,7 +26,7 @@ SN,ID,Name,Network,Active,Location,Environment,latitude,longitude,PurpleAir lati
 25,121513,5 Gymnasio Patron,Schools Patras,Y,5 Gymnasio Patron,Outdoor,38.23702974,21.74642157,,,5o Gymnasio Patron,Urban,10:52:1C:41:31:2,12/7/2022,-,,,,
 26,202577,15_Dimotiko_Patras_2026,Schools Patras,Y,15 Dimotiko Patras,Outdoor,38.23502674,21.74546137,,,15 Dimotiko Patras,Urban,C8:C9:A3:F:5D:5B,5/20/2026,-,,,,
 27,202609,13 Gymnasio Patras,Schools Patras,Y,13 Gymnasio Patras,Outdoor,38.27484898,21.7562749,38.27655135,21.76060874,49 Dimotiko Patras 2024,Suburban,C8:C9:A3:F:5D:D,11/19/2026,-,spyros@chemeng.upatras.gr,laqs.forth@gmail.com,check location,
-28,57523,Drepano,TITAN,Y,Drepano,Outdoor,,,,,Germanou_Test04,,84:F3:EB:6E:93:B6,2/15/2023,-,,,,
+28,308898,Drepano,TITAN,Y,Drepano,Outdoor,38.2525,21.6128,,,Drepano_2026,,F0:24:F9:C2:E3:24,2/15/2023,-,,,,
 29,298495,Araxovitika 2025,TITAN,Y,Araxovitika,Outdoor,38.33,21.84139,,,Araxovitika 2025,,A0:20:A6:B:82:5,10/14/2025,-,,,,
 30,14993,Upatras Ps,TITAN,Y,Psathopirgos,Outdoor,,,,,Upat_Psath_2024,,84:f3:eb:45:1e:49,10/9/2024,-,,,,
 31,26539,Nafpaktos-Kotroni,Nafpaktos,Y,Nafpaktos-Kotroni,Outdoor,38.3806655,21.79871956,,,Nafpaktos1,Suburban,,,-,akaza@upatras.gr,,,
@@ -72,3 +72,4 @@ SN,ID,Name,Network,Active,Location,Environment,latitude,longitude,PurpleAir lati
 4,56491,Rio old 2,Patras,Y,Rio,Outdoor,38.304512,21.794697,,,Rio 2024,Suburban,50:2:91:DF:82:CF,10/15/2024,11/03/2026,giokosmopoulos@gmail.com,akaza@upatras.gr,,
 19,202609,49 Dimotiko Patras,Schools Patras,Y,49 Dimotiko Patras,Outdoor,38.27691,21.760338,,,49 Dimotiko Patras 2024,Suburban,C8:C9:A3:F:5D:D,10/10/2024,11/10/2026,spyros@chemeng.upatras.gr,laqs.forth@gmail.com,,
 8,23759,Germanou,Patras,Y,Germanou,Outdoor,38.241177,21.741581,,,Germanou,City Center,??????????,3/7/2019,-,,,,colocated also with Germanou_Test and Germanou_Test04 and Grimm analyzer during 03/12/2020-04/2021
+28,57523,Drepano,TITAN,Y,Drepano,Outdoor,,,,,Germanou_Test04,,84:F3:EB:6E:93:B6,2/15/2023,-,,,,
