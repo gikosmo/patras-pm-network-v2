@@ -42,8 +42,7 @@
     308902,
     323026,
     308912,
-    23759,
-    57523
+    23759
   ],
   "stations": [
     {
@@ -318,13 +317,6 @@
       "name": "Germanou",
       "latitude": 38.241177,
       "longitude": 21.741581
-    },
-    {
-      "sensor_index": 57523,
-      "sn": "28",
-      "name": "Drepano",
-      "latitude": null,
-      "longitude": null
     }
   ],
   "history": {
